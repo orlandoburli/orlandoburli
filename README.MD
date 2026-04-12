@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=orlandoburli&color=2563eb&style=flat-square&label=Profile+Views" alt="Profile Views"/>
+</div>
+
 # Hey, I'm Orlando Burli Junior 👋
 
 **Senior Software Engineer** at [Rocket Lawyer](https://github.com/rocketlawyer) with 20+ years of experience building scalable systems, leading engineering teams, and designing cloud-native architectures.
