@@ -52,6 +52,10 @@
 ### GitHub stats
 
 <div align="center">
+  <a href="https://gitsquashed.com/orlandoburli">
+    <img width="360" src="images/gitsquashed-2026.png" alt="My 2026 on GitHub: 11,874 contributions, longest streak 40 days"/>
+  </a>
+  <br/><br/>
   <a href="https://github.com/orlandoburli">
     <img height="170" src="https://streak-stats.demolab.com/?user=orlandoburli&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
   </a>
